@@ -1,0 +1,53 @@
+.profileCard {
+  max-width: 600px;
+  background: var(--surface-solid);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  padding: var(--pad-xl);
+  box-shadow: var(--shadow);
+}
+
+.profileGrid {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.profileLabel {
+  color: var(--muted);
+  font-weight: 600;
+  font-size: 14px;
+  padding-top: 2px;
+}
+
+.profileValue {
+  color: var(--text);
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.profileActions {
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* Nút logout dạng danger */
+.btn.danger {
+  padding: 10px 20px;
+  border-radius: var(--radius);
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid var(--danger-border);
+  background: var(--danger-bg);
+  color: var(--danger-text);
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.btn.danger:hover {
+  background: color-mix(in srgb, var(--danger-bg) 70%, var(--danger-text) 30%);
+}

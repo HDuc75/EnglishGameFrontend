@@ -1,0 +1,95 @@
+/* Modern Leaderboard */
+.egTable {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: var(--radius-lg);
+  background: var(--surface-solid);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+
+.egTable thead th {
+  padding: 16px;
+  text-align: left;
+  font-weight: 700;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  background: var(--surface-hover);
+  color: var(--muted);
+  border-bottom: 2px solid var(--border);
+}
+
+.egTable tbody td {
+  padding: 16px;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface-solid);
+  color: var(--text);
+  font-size: 14px;
+  vertical-align: middle;
+  transition: background 0.2s ease;
+}
+
+.egTable tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.egTable tbody tr:hover td {
+  background: var(--surface-hover);
+}
+
+.tdCenter {
+  text-align: center;
+}
+
+.tdPrimary {
+  font-weight: 600;
+  color: var(--text);
+}
+
+.tdScore {
+  font-weight: 700;
+  color: var(--accent-strong);
+}
+
+.tdRank {
+  font-weight: 800;
+  font-family: 'Outfit', sans-serif;
+  color: var(--muted);
+}
+
+.topRank td {
+  background: color-mix(in srgb, #eab308 10%, var(--surface-solid)) !important;
+}
+
+.topRank .tdRank {
+  color: #ca8a04;
+}
+
+.theme-dark .topRank .tdRank {
+  color: #facc15;
+}
+
+.egAlert {
+  border: 1px solid var(--danger-border);
+  background: var(--danger-bg);
+  padding: 16px;
+  border-radius: var(--radius);
+  color: var(--danger-text);
+  margin-bottom: 16px;
+  font-weight: 500;
+}
+
+.lbHead {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.lbFilter {
+  min-width: 180px;
+}

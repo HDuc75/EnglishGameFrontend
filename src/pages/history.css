@@ -1,0 +1,108 @@
+/* Modern History Table */
+.egTable {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: var(--radius-lg);
+  background: var(--surface-solid);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+
+.egTable thead th {
+  padding: 16px;
+  text-align: left;
+  font-weight: 700;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  background: var(--surface-hover);
+  color: var(--muted);
+  border-bottom: 2px solid var(--border);
+}
+
+.egTable tbody td {
+  padding: 16px;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface-solid);
+  color: var(--text);
+  font-size: 14px;
+  vertical-align: middle;
+  transition: background 0.2s ease;
+}
+
+.egTable tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* hover row */
+.egTable tbody tr {
+  cursor: pointer;
+}
+
+.egTable tbody tr:hover td {
+  background: var(--surface-hover);
+}
+
+/* nhấn mạnh row chưa kết thúc */
+.rowActive td {
+  background: color-mix(in srgb, var(--accent-soft) 40%, var(--surface-solid)) !important;
+}
+
+.tdCenter {
+  text-align: center;
+}
+
+.tdPrimary {
+  font-weight: 600;
+  color: var(--text);
+}
+
+.tdSecondary {
+  margin-top: 4px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.tdScore {
+  font-weight: 700;
+  color: var(--accent-strong);
+}
+
+/* Badge trạng thái */
+.statusBadge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.statusBadge.done {
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+}
+
+.statusBadge.open {
+  background: color-mix(in srgb, #eab308 20%, transparent);
+  color: #ca8a04;
+}
+
+.theme-dark .statusBadge.open {
+  color: #facc15;
+}
+
+/* Alert lỗi theo theme */
+.egAlert {
+  border: 1px solid var(--danger-border);
+  background: var(--danger-bg);
+  padding: 16px;
+  border-radius: var(--radius);
+  color: var(--danger-text);
+  margin-bottom: 16px;
+  font-weight: 500;
+}

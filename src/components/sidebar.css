@@ -1,0 +1,108 @@
+.sidebar {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: var(--pad-lg) var(--pad);
+  gap: var(--pad);
+  background: transparent;
+  color: var(--text);
+  overflow-y: auto;
+}
+
+.brand {
+  padding: var(--pad-sm) var(--pad);
+  margin-bottom: var(--pad-sm);
+  display: flex;
+  align-items: center;
+}
+
+.brandText {
+  font-size: 28px;
+  font-weight: 900;
+  letter-spacing: -0.5px;
+  color: var(--accent-strong);
+  font-family: 'Outfit', sans-serif;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.navItem {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 16px;
+  border-radius: var(--radius);
+  color: var(--text);
+  font-weight: 600;
+  font-size: 15px;
+  text-decoration: none;
+  background: transparent;
+  border: 1px solid transparent;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.navItem:hover {
+  background: var(--surface-hover);
+  transform: translateX(4px);
+}
+
+.navItem.active {
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+  border: 1px solid color-mix(in srgb, var(--accent-strong) 30%, transparent);
+}
+
+.navIcon {
+  width: 24px;
+  height: 24px;
+  display: grid;
+  place-items: center;
+  font-size: 20px;
+  transition: transform 0.2s ease;
+}
+
+.navItem:hover .navIcon {
+  transform: scale(1.1);
+}
+
+.navItem.active .navIcon {
+  color: var(--accent-strong);
+}
+
+.sidebarFooter {
+  margin-top: auto;
+  padding: 16px;
+  border-radius: var(--radius);
+  border: 1px dashed var(--border-strong);
+  color: var(--muted);
+  font-size: 13px;
+  background: var(--surface);
+  text-align: center;
+  font-weight: 500;
+}
+
+/* Divider giữa các nhóm menu */
+.navDivider {
+  height: 1px;
+  background: var(--border);
+  margin: 4px 8px;
+}
+
+/* Menu Admin — màu đặc biệt để phân biệt */
+.navItemAdmin {
+  color: #7c3aed;
+}
+.navItemAdmin:hover {
+  background: rgba(124, 58, 237, 0.08);
+  color: #7c3aed;
+}
+.navItemAdmin.active {
+  background: rgba(124, 58, 237, 0.12);
+  color: #7c3aed;
+  border-color: rgba(124, 58, 237, 0.3);
+}
